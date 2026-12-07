@@ -1,0 +1,11 @@
+# CIFAR-10 download (~340 MB)
+data/
+
+# Notebook junk
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
